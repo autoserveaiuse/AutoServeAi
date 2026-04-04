@@ -16,18 +16,18 @@
     --gray: #8899AA;
     --light-bg: #F0F4F8;
   }
-
+ 
   * { margin: 0; padding: 0; box-sizing: border-box; }
-
+ 
   html { scroll-behavior: smooth; }
-
+ 
   body {
     font-family: 'DM Sans', sans-serif;
     background: var(--navy);
     color: var(--white);
     overflow-x: hidden;
   }
-
+ 
   /* NAV */
   nav {
     position: fixed;
@@ -41,7 +41,7 @@
     backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(201, 168, 76, 0.2);
   }
-
+ 
   .logo {
     font-family: 'Playfair Display', serif;
     font-size: 1.5rem;
@@ -49,15 +49,15 @@
     color: var(--white);
     letter-spacing: 0.5px;
   }
-
+ 
   .logo span { color: var(--gold); }
-
+ 
   nav ul {
     display: flex;
     gap: 2.5rem;
     list-style: none;
   }
-
+ 
   nav ul a {
     color: var(--gray);
     text-decoration: none;
@@ -66,9 +66,9 @@
     letter-spacing: 0.5px;
     transition: color 0.3s;
   }
-
+ 
   nav ul a:hover { color: var(--gold); }
-
+ 
   .nav-cta {
     background: var(--gold);
     color: var(--navy) !important;
@@ -77,9 +77,9 @@
     font-weight: 600 !important;
     transition: background 0.3s !important;
   }
-
+ 
   .nav-cta:hover { background: var(--gold-light) !important; color: var(--navy) !important; }
-
+ 
   /* HERO */
   .hero {
     min-height: 100vh;
@@ -89,7 +89,7 @@
     position: relative;
     overflow: hidden;
   }
-
+ 
   .hero::before {
     content: '';
     position: absolute;
@@ -100,7 +100,7 @@
     background: radial-gradient(circle, rgba(201, 168, 76, 0.08) 0%, transparent 70%);
     pointer-events: none;
   }
-
+ 
   .hero::after {
     content: '';
     position: absolute;
@@ -110,7 +110,7 @@
     height: 1px;
     background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.3), transparent);
   }
-
+ 
   .hero-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -120,7 +120,7 @@
     margin: 0 auto;
     width: 100%;
   }
-
+ 
   .hero-tag {
     display: inline-block;
     background: rgba(201, 168, 76, 0.1);
@@ -134,7 +134,7 @@
     margin-bottom: 1.5rem;
     animation: fadeUp 0.6s ease forwards;
   }
-
+ 
   .hero h1 {
     font-family: 'Playfair Display', serif;
     font-size: clamp(2.5rem, 5vw, 4rem);
@@ -143,12 +143,12 @@
     margin-bottom: 1.5rem;
     animation: fadeUp 0.6s ease 0.1s both;
   }
-
+ 
   .hero h1 em {
     font-style: normal;
     color: var(--gold);
   }
-
+ 
   .hero p {
     color: var(--gray);
     font-size: 1.1rem;
@@ -157,13 +157,13 @@
     max-width: 480px;
     animation: fadeUp 0.6s ease 0.2s both;
   }
-
+ 
   .hero-buttons {
     display: flex;
     gap: 1rem;
     animation: fadeUp 0.6s ease 0.3s both;
   }
-
+ 
   .btn-primary {
     background: var(--gold);
     color: var(--navy);
@@ -177,13 +177,13 @@
     transition: all 0.3s;
     letter-spacing: 0.5px;
   }
-
+ 
   .btn-primary:hover {
     background: var(--gold-light);
     transform: translateY(-2px);
     box-shadow: 0 8px 25px rgba(201, 168, 76, 0.3);
   }
-
+ 
   .btn-secondary {
     border: 1px solid rgba(201, 168, 76, 0.4);
     color: var(--gold);
@@ -196,24 +196,24 @@
     display: inline-block;
     transition: all 0.3s;
   }
-
+ 
   .btn-secondary:hover {
     background: rgba(201, 168, 76, 0.1);
     transform: translateY(-2px);
   }
-
+ 
   /* HERO CARD */
   .hero-visual {
     animation: fadeUp 0.6s ease 0.4s both;
   }
-
+ 
   .hero-card {
     background: var(--navy-mid);
     border: 1px solid rgba(201, 168, 76, 0.15);
     padding: 2rem;
     position: relative;
   }
-
+ 
   .hero-card::before {
     content: '';
     position: absolute;
@@ -222,7 +222,7 @@
     height: 100%;
     background: var(--gold);
   }
-
+ 
   .card-label {
     font-size: 0.7rem;
     letter-spacing: 2px;
@@ -231,7 +231,7 @@
     font-weight: 600;
     margin-bottom: 1rem;
   }
-
+ 
   .chat-bubble {
     background: var(--navy-light);
     padding: 0.8rem 1rem;
@@ -242,21 +242,21 @@
     max-width: 85%;
     line-height: 1.5;
   }
-
+ 
   .chat-bubble.right {
     background: rgba(201, 168, 76, 0.15);
     border-radius: 8px 0 8px 8px;
     margin-left: auto;
     color: var(--gold-light);
   }
-
+ 
   .chat-time {
     font-size: 0.7rem;
     color: var(--gray);
     margin-top: 0.3rem;
     text-align: right;
   }
-
+ 
   .card-stats {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -265,11 +265,11 @@
     padding-top: 1.5rem;
     border-top: 1px solid rgba(201, 168, 76, 0.1);
   }
-
+ 
   .stat {
     text-align: center;
   }
-
+ 
   .stat-num {
     font-family: 'Playfair Display', serif;
     font-size: 1.8rem;
@@ -277,18 +277,18 @@
     color: var(--gold);
     display: block;
   }
-
+ 
   .stat-label {
     font-size: 0.7rem;
     color: var(--gray);
     letter-spacing: 0.5px;
   }
-
+ 
   /* SECTION SHARED */
   section {
     padding: 6rem 5%;
   }
-
+ 
   .section-tag {
     font-size: 0.72rem;
     letter-spacing: 2.5px;
@@ -298,7 +298,7 @@
     margin-bottom: 0.8rem;
     display: block;
   }
-
+ 
   .section-title {
     font-family: 'Playfair Display', serif;
     font-size: clamp(1.8rem, 3.5vw, 2.8rem);
@@ -306,24 +306,24 @@
     line-height: 1.2;
     margin-bottom: 1rem;
   }
-
+ 
   .section-sub {
     color: var(--gray);
     font-size: 1rem;
     line-height: 1.8;
     max-width: 520px;
   }
-
+ 
   .section-header {
     margin-bottom: 3.5rem;
   }
-
+ 
   /* SERVICES */
   .services {
     background: var(--navy-mid);
     position: relative;
   }
-
+ 
   .services::before {
     content: '';
     position: absolute;
@@ -331,7 +331,7 @@
     height: 1px;
     background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.3), transparent);
   }
-
+ 
   .services-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -339,7 +339,7 @@
     max-width: 1200px;
     margin: 0 auto;
   }
-
+ 
   .service-card {
     background: var(--navy);
     border: 1px solid rgba(201, 168, 76, 0.1);
@@ -348,7 +348,7 @@
     transition: all 0.3s;
     overflow: hidden;
   }
-
+ 
   .service-card::after {
     content: '';
     position: absolute;
@@ -358,15 +358,15 @@
     background: var(--gold);
     transition: width 0.3s;
   }
-
+ 
   .service-card:hover {
     border-color: rgba(201, 168, 76, 0.3);
     transform: translateY(-4px);
     box-shadow: 0 20px 40px rgba(0,0,0,0.3);
   }
-
+ 
   .service-card:hover::after { width: 100%; }
-
+ 
   .service-icon {
     width: 44px;
     height: 44px;
@@ -378,7 +378,7 @@
     margin-bottom: 1.2rem;
     font-size: 1.2rem;
   }
-
+ 
   .service-card h3 {
     font-family: 'Playfair Display', serif;
     font-size: 1.15rem;
@@ -386,19 +386,19 @@
     margin-bottom: 0.7rem;
     color: var(--white);
   }
-
+ 
   .service-card p {
     color: var(--gray);
     font-size: 0.88rem;
     line-height: 1.7;
   }
-
+ 
   /* HOW IT WORKS */
   .how {
     max-width: 1200px;
     margin: 0 auto;
   }
-
+ 
   .steps {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -406,7 +406,7 @@
     position: relative;
     margin-top: 3rem;
   }
-
+ 
   .steps::before {
     content: '';
     position: absolute;
@@ -416,12 +416,12 @@
     height: 1px;
     background: linear-gradient(90deg, var(--gold), rgba(201, 168, 76, 0.2));
   }
-
+ 
   .step {
     text-align: center;
     padding: 0 1.5rem;
   }
-
+ 
   .step-num {
     width: 56px;
     height: 56px;
@@ -438,26 +438,26 @@
     position: relative;
     z-index: 1;
   }
-
+ 
   .step h4 {
     font-size: 0.95rem;
     font-weight: 600;
     margin-bottom: 0.5rem;
     color: var(--white);
   }
-
+ 
   .step p {
     font-size: 0.82rem;
     color: var(--gray);
     line-height: 1.6;
   }
-
+ 
   /* PRICING */
   .pricing {
     background: var(--navy-mid);
     position: relative;
   }
-
+ 
   .pricing::before {
     content: '';
     position: absolute;
@@ -465,7 +465,7 @@
     height: 1px;
     background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.3), transparent);
   }
-
+ 
   .pricing-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -473,7 +473,7 @@
     max-width: 1000px;
     margin: 0 auto;
   }
-
+ 
   .price-card {
     background: var(--navy);
     border: 1px solid rgba(201, 168, 76, 0.1);
@@ -482,12 +482,12 @@
     position: relative;
     transition: all 0.3s;
   }
-
+ 
   .price-card.featured {
     border-color: var(--gold);
     background: var(--navy-light);
   }
-
+ 
   .price-card.featured::before {
     content: 'MOST POPULAR';
     position: absolute;
@@ -502,12 +502,12 @@
     padding: 0.3rem 1rem;
     white-space: nowrap;
   }
-
+ 
   .price-card:hover {
     transform: translateY(-4px);
     box-shadow: 0 20px 40px rgba(0,0,0,0.3);
   }
-
+ 
   .price-name {
     font-size: 0.75rem;
     letter-spacing: 2px;
@@ -516,7 +516,7 @@
     font-weight: 600;
     margin-bottom: 1rem;
   }
-
+ 
   .price-amount {
     font-family: 'Playfair Display', serif;
     font-size: 3rem;
@@ -525,25 +525,25 @@
     line-height: 1;
     margin-bottom: 0.3rem;
   }
-
+ 
   .price-amount span {
     font-size: 1.2rem;
     color: var(--gray);
     font-family: 'DM Sans', sans-serif;
   }
-
+ 
   .price-setup {
     font-size: 0.8rem;
     color: var(--gray);
     margin-bottom: 1.5rem;
   }
-
+ 
   .price-features {
     list-style: none;
     margin-bottom: 2rem;
     text-align: left;
   }
-
+ 
   .price-features li {
     padding: 0.5rem 0;
     font-size: 0.85rem;
@@ -553,7 +553,7 @@
     align-items: center;
     gap: 0.6rem;
   }
-
+ 
   .price-features li::before {
     content: '✓';
     color: var(--gold);
@@ -561,27 +561,27 @@
     font-size: 0.8rem;
     flex-shrink: 0;
   }
-
+ 
   /* CONTACT */
   .contact {
     max-width: 700px;
     margin: 0 auto;
     text-align: center;
   }
-
+ 
   .contact-form {
     display: grid;
     gap: 1rem;
     margin-top: 2.5rem;
     text-align: left;
   }
-
+ 
   .form-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1rem;
   }
-
+ 
   .form-group label {
     display: block;
     font-size: 0.78rem;
@@ -591,7 +591,7 @@
     font-weight: 600;
     margin-bottom: 0.4rem;
   }
-
+ 
   .form-group input,
   .form-group select,
   .form-group textarea {
@@ -605,16 +605,16 @@
     outline: none;
     transition: border-color 0.3s;
   }
-
+ 
   .form-group input:focus,
   .form-group select:focus,
   .form-group textarea:focus {
     border-color: var(--gold);
   }
-
+ 
   .form-group select option { background: var(--navy-mid); }
   .form-group textarea { resize: vertical; min-height: 100px; }
-
+ 
   /* FOOTER */
   footer {
     background: var(--navy-mid);
@@ -626,26 +626,26 @@
     flex-wrap: wrap;
     gap: 1rem;
   }
-
+ 
   .footer-logo {
     font-family: 'Playfair Display', serif;
     font-size: 1.3rem;
     font-weight: 700;
   }
-
+ 
   .footer-logo span { color: var(--gold); }
-
+ 
   footer p {
     color: var(--gray);
     font-size: 0.82rem;
   }
-
+ 
   /* ANIMATIONS */
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
   }
-
+ 
   /* RESPONSIVE */
   @media (max-width: 768px) {
     nav ul { display: none; }
@@ -660,7 +660,7 @@
 </style>
 </head>
 <body>
-
+ 
 <!-- NAV -->
 <nav>
   <div class="logo">AutoServe<span>AI</span></div>
@@ -671,7 +671,7 @@
     <li><a href="#contact" class="nav-cta">Get Started</a></li>
   </ul>
 </nav>
-
+ 
 <!-- HERO -->
 <section class="hero">
   <div class="hero-grid">
@@ -711,7 +711,7 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- SERVICES -->
 <section class="services" id="services">
   <div style="max-width:1200px; margin:0 auto;">
@@ -754,7 +754,7 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- HOW IT WORKS -->
 <section id="how" style="padding: 6rem 5%;">
   <div class="how">
@@ -787,7 +787,7 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- PRICING -->
 <section class="pricing" id="pricing">
   <div style="max-width:1200px; margin:0 auto;">
@@ -839,32 +839,32 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- CONTACT -->
 <section id="contact" style="padding: 6rem 5%;">
   <div class="contact">
     <span class="section-tag">Get In Touch</span>
     <h2 class="section-title">Ready to Stop<br>Losing Customers?</h2>
     <p class="section-sub" style="margin: 0 auto 0.5rem;">Get a free audit of your current setup. We'll show you exactly where you're losing leads and how to fix it.</p>
-    <form class="contact-form" onsubmit="handleSubmit(event)">
+    <form class="contact-form" action="https://formspree.io/f/mbdpavlr" method="POST">
       <div class="form-row">
         <div class="form-group">
           <label>Your Name</label>
-          <input type="text" placeholder="John Smith" required>
+          <input type="text" name="name" placeholder="John Smith" required>
         </div>
         <div class="form-group">
           <label>Business Name</label>
-          <input type="text" placeholder="Smith's Barbershop" required>
+          <input type="text" name="business" placeholder="Smith's Barbershop" required>
         </div>
       </div>
       <div class="form-row">
         <div class="form-group">
           <label>Phone Number</label>
-          <input type="tel" placeholder="(555) 000-0000">
+          <input type="tel" name="phone" placeholder="(555) 000-0000">
         </div>
         <div class="form-group">
           <label>Business Type</label>
-          <select>
+          <select name="industry">
             <option value="">Select your industry</option>
             <option>Salon / Barbershop</option>
             <option>Gym / Fitness</option>
@@ -877,20 +877,20 @@
       </div>
       <div class="form-group">
         <label>Biggest Challenge</label>
-        <textarea placeholder="What's the biggest problem in your business right now? Missing calls? No-shows? Slow follow up?"></textarea>
+        <textarea name="challenge" placeholder="What's the biggest problem in your business right now? Missing calls? No-shows? Slow follow up?"></textarea>
       </div>
       <button type="submit" class="btn-primary" style="width:100%; padding:1rem; font-size:1rem; cursor:pointer;">Request Free Audit →</button>
     </form>
   </div>
 </section>
-
+ 
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo">AutoServe<span>AI</span></div>
   <p>Helping local businesses capture every customer automatically.</p>
   <p style="color: var(--gray); font-size:0.78rem;">© 2025 AutoServe AI. All rights reserved.</p>
 </footer>
-
+ 
 <script>
   function handleSubmit(e) {
     e.preventDefault();
@@ -899,7 +899,7 @@
     btn.style.background = '#27AE60';
     btn.disabled = true;
   }
-
+ 
   // Subtle scroll animations
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -909,7 +909,7 @@
       }
     });
   }, { threshold: 0.1 });
-
+ 
   document.querySelectorAll('.service-card, .step, .price-card').forEach(el => {
     el.style.opacity = '0';
     el.style.transform = 'translateY(20px)';
@@ -919,3 +919,4 @@
 </script>
 </body>
 </html>
+ 
